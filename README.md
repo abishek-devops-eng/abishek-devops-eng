@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Abishek
 
-<!--
-**abishek-devops-eng/abishek-devops-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring DevOps Engineer
 
-Here are some ideas to get you started:
+I'm passionate about DevOps, Cloud Computing, Automation and CI/CD.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- Linux
+- Git & GitHub
+- AWS
+- Jenkins
+- Maven
+- Docker
+- Kubernetes
+- SonarQube
+- Terraform
+
+### 📚 Currently Learning
+- CI/CD Pipeline Automation
+- Jenkins Deployment
+- Docker Containerization
+- Kubernetes
+- AWS Cloud
+
+### 🎯 Career Goal
+To become a professional DevOps Engineer and build real-world automation projects.
+
+### 📂 My Projects
+- Java Maven Web Application
+- Jenkins CI/CD Pipeline
+- SonarQube Code Analysis
+
+### 📫 Connect With Me
+GitHub: https://github.com/abishek-devops-eng
